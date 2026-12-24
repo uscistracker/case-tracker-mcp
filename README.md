@@ -51,7 +51,7 @@ gemini mcp add --transport http case-tracker https://uscistracker.co/mcp
 Install Case Tracker's skills into your coding agent:
 
 ```bash
-npx skills add Reload-Apps/case-tracker-mcp
+npx skills add uscistracker/case-tracker-mcp
 ```
 
 Included skills under `skills/`:
@@ -73,7 +73,7 @@ Included skills under `skills/`:
 - **Sandbox (zero-auth):** https://uscistracker.co/v1/sandbox
 - **Agent Onboarding (`SKILL.md`):** https://uscistracker.co/SKILL.md
 - **Agent Authentication (`auth.md`):** https://uscistracker.co/auth.md
-- **TypeScript SDK & CLI:** https://github.com/Reload-Apps/case-tracker-sdk
+- **TypeScript SDK & CLI:** https://github.com/uscistracker/case-tracker-sdk
 - **Support:** support@uscistracker.co
 
 ## License
