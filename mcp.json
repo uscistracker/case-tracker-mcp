@@ -1,0 +1,13 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "case-tracker": {
+      "type": "streamable-http",
+      "url": "https://uscistracker.co/mcp"
+    },
+    "case-tracker-docs": {
+      "type": "streamable-http",
+      "url": "https://uscistracker.co/mcp/docs"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "case-tracker",
+  "version": "1.1.0",
+  "description": "Follow U.S. immigration cases with USCIS, understand official case statuses, validate receipt numbers, and practice for the U.S. citizenship civics test. Not affiliated with USCIS.",
+  "author": {
+    "name": "Reload Technologies - FZCO",
+    "email": "support@uscistracker.co",
+    "url": "https://uscistracker.co"
+  },
+  "homepage": "https://uscistracker.co",
+  "repository": "https://github.com/Reload-Apps/case-tracker-mcp",
+  "license": "Apache-2.0",
+  "keywords": [
+    "uscis",
+    "immigration",
+    "case-status",
+    "case-tracker",
+    "receipt-number",
+    "citizenship-test",
+    "civics-test",
+    "mcp",
+    "i-485",
+    "i-130",
+    "i-765",
+    "n-400"
+  ]
+}

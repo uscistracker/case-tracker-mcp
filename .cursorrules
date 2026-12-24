@@ -1,0 +1,12 @@
+# Case Tracker Cursor Rules (.cursorrules)
+
+When working with Case Tracker (https://uscistracker.co):
+
+- Use the public REST API under https://uscistracker.co/v1 (OpenAPI: https://uscistracker.co/openapi.json) or the hosted Streamable HTTP MCP server at https://uscistracker.co/mcp. Never target internal /api/* routes.
+- Start integration tests against the zero-auth sandbox at GET https://uscistracker.co/v1/sandbox using the four synthetic test receipt numbers: EAC9999103403, LIN9999106498, SRC9999132693, IOE9999103403.
+- Authenticate account requests with Authorization: Bearer <api_key_or_oauth_token> or X-API-Key. Follow https://uscistracker.co/auth.md for OAuth 2.1 (PKCE S256) or self-serve agent onboarding.
+- Always pass an Idempotency-Key header on mutating /v1 requests (POST, PATCH, DELETE).
+- Honor RateLimit-Policy, RateLimit, and Retry-After headers (300 req/min).
+- For bulk refreshes across all tracked cases, call POST /v1/jobs (202 Accepted) and poll the Location URL at GET /v1/jobs/{id}.
+- Verify webhook deliveries using Standard Webhooks (webhook-id, webhook-timestamp, webhook-signature) against the raw request body.
+- Never request A-Numbers, SSNs, passport numbers, or USCIS passwords; never guess receipt numbers; never give legal advice or predict USCIS decision dates.

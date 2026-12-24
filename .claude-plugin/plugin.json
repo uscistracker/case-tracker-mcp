@@ -1,0 +1,35 @@
+{
+  "name": "case-tracker",
+  "displayName": "Case Tracker",
+  "version": "1.0.0",
+  "description": "Follow your U.S. immigration cases with USCIS from Claude. See where each case stands, have a USCIS notice explained in plain words, practice for the citizenship test, and write a summary to share.",
+  "author": {
+    "name": "Reload Technologies - FZCO",
+    "email": "support@uscistracker.co",
+    "url": "https://uscistracker.co"
+  },
+  "homepage": "https://uscistracker.co",
+  "license": "Apache-2.0",
+  "keywords": [
+    "uscis",
+    "immigration",
+    "case status",
+    "case tracker",
+    "receipt number",
+    "green card",
+    "work permit",
+    "citizenship",
+    "citizenship test",
+    "civics test",
+    "naturalization",
+    "i-485",
+    "i-130",
+    "i-765",
+    "n-400"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://uscistracker.co/claude",
+  "supportUrl": "https://uscistracker.co/contact",
+  "privacyPolicyUrl": "https://uscistracker.co/privacy",
+  "termsOfServiceUrl": "https://uscistracker.co/terms"
+}

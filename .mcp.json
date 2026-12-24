@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "case-tracker": {
+      "type": "http",
+      "url": "https://uscistracker.co/mcp"
+    },
+    "case-tracker-docs": {
+      "type": "http",
+      "url": "https://uscistracker.co/mcp/docs"
+    }
+  }
+}
