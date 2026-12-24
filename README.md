@@ -1,5 +1,7 @@
 # Case Tracker MCP Server & Agent Plugin
 
+[![Case Tracker MCP connector](https://glama.ai/mcp/connectors/co.uscistracker/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/co.uscistracker/mcp)
+
 Official public repository for the **Case Tracker** Model Context Protocol (MCP) server, Agent Plugin manifest, coding-agent rules, and reusable agent skills for [uscistracker.co](https://uscistracker.co).
 
 Case Tracker is an independent application operated by Reload Technologies - FZCO. It is not affiliated with or endorsed by USCIS or any U.S. government agency, and it does not provide legal advice or predict case decisions.
@@ -10,7 +12,8 @@ There is nothing to run locally — connect your MCP client directly over Stream
 
 - **Product MCP Server:** `https://uscistracker.co/mcp` ([Server Card](https://uscistracker.co/mcp/server-card))
 - **Documentation MCP Server:** `https://uscistracker.co/mcp/docs` ([Server Card](https://uscistracker.co/mcp/docs/server-card))
-- **MCP Registry ID:** `co.uscistracker/mcp`
+- **MCP Registry ID:** [`co.uscistracker/mcp`](https://registry.modelcontextprotocol.io/v0.1/servers/co.uscistracker%2Fmcp/versions/latest)
+- **Glama Directory:** [Case Tracker MCP Connector](https://glama.ai/mcp/connectors/co.uscistracker/mcp) (browse tools, quality score, and test online with MCP Inspector)
 - **Authentication:** Public USCIS reference tools work without credentials. Personal case tracking, alerts, and citizenship test practice use OAuth 2.1 (CIMD / Dynamic Client Registration) or `Authorization: Bearer <API_KEY>` (see [auth.md](https://uscistracker.co/auth.md)).
 
 ## Quick Connect
