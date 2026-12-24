@@ -1,6 +1,7 @@
 {
-  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
   "name": "case-tracker",
+  "displayName": "Case Tracker (USCIS)",
   "version": "1.1.0",
   "description": "Follow U.S. immigration cases with USCIS, understand official case statuses, validate receipt numbers, and practice for the U.S. citizenship civics test. Not affiliated with USCIS.",
   "author": {
@@ -11,6 +12,8 @@
   "homepage": "https://uscistracker.co",
   "repository": "https://github.com/Reload-Apps/case-tracker-mcp",
   "license": "Apache-2.0",
+  "privacyPolicyUrl": "https://uscistracker.co/privacy",
+  "termsOfServiceUrl": "https://uscistracker.co/terms",
   "keywords": [
     "uscis",
     "immigration",

@@ -1,0 +1,22 @@
+---
+description: Rules for integrating Case Tracker (uscistracker.co) USCIS case status API, MCP servers, and sandbox fixtures.
+globs: "**/*"
+alwaysApply: true
+---
+
+# Case Tracker (uscistracker.co) Agent Rules
+
+- **Independence & scope**: Case Tracker is operated independently by Reload Technologies - FZCO. Never claim government affiliation, never give legal advice, and never predict USCIS decision dates.
+- **Zero-auth reference & sandbox**:
+  - Sandbox page: `https://uscistracker.co/sandbox`
+  - Sandbox API: `GET https://uscistracker.co/v1/sandbox` and `GET https://uscistracker.co/v1/sandbox/receipts`
+  - Test receipt numbers: `EAC9999103403`, `LIN9999106498`, `SRC9999132693`, `IOE9999103403`
+  - Public reference: `GET /v1/receipts/validate`, `GET /v1/statuses`, `GET /v1/forms`, `GET /v1/approval-times`, `GET /v1/civics/questions`
+- **MCP servers**:
+  - Product MCP: `https://uscistracker.co/mcp`
+  - Documentation MCP: `https://uscistracker.co/mcp/docs`
+- **Auth & security**:
+  - Never ask for A-Numbers, SSNs, passport numbers, or USCIS passwords.
+  - Authenticate with `Authorization: Bearer $CASE_TRACKER_KEY` (or OAuth 2.1 with PKCE S256). See `https://uscistracker.co/auth.md`.
+  - Send `Idempotency-Key` on mutating requests (`POST`, `PATCH`, `DELETE`) and respect `RateLimit` / `Retry-After` headers.
+  - Use `POST /v1/jobs` (`202 Accepted` + `Location`) for async bulk refreshes and poll `GET /v1/jobs/{id}`.
