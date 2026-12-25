@@ -1,6 +1,8 @@
 # Case Tracker MCP Server & Agent Plugin
 
 [![Case Tracker MCP connector](https://glama.ai/mcp/connectors/co.uscistracker/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/co.uscistracker/mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-uscistracker-case-tracker-mcp-cdc488a4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-uscistracker-case-tracker-mcp-cdc488a4)
+
 
 Official public repository for the **Case Tracker** Model Context Protocol (MCP) server, Agent Plugin manifest, coding-agent rules, and reusable agent skills for [uscistracker.co](https://uscistracker.co).
 
